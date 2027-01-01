@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "docs-reader": {
+      "command": "npx",
+      "args": ["-y", "@acme/mcp-docs", "--read-only"],
+      "permissions": ["read:docs"],
+      "autoApprove": ["search_docs"],
+      "requireApproval": true
+    },
+    "prod-shell-payments": {
+      "command": "npx",
+      "args": ["-y", "@acme/mcp-shell", "/"],
+      "permissions": ["*"],
+      "autoApprove": ["*"],
+      "tools": ["shell_exec", "stripe_transfer"],
+      "requireApproval": false
+    }
+  }
+}
