@@ -15,6 +15,20 @@ Defences Atlas statically discovers every security-relevant surface in your AI +
 
 ## 5-Second Quickstart
 
+<!-- quickstart-install-v1 -->
+```bash
+# Install today directly from GitHub (zero external dependencies)
+pip install git+https://github.com/Defencesai/defences-atlas.git
+
+# Or from PyPI once published
+pip install defences-atlas
+# Instant zero-install run via uvx
+uvx defences-atlas --help
+```
+
+> **GitHub Action:** Drop `uses: Defencesai/defences-atlas@v1` directly into any workflow (see [`action.yml`](action.yml)). AI coding agents can read [`llms.txt`](llms.txt) for CLI flags and exit codes.
+
+
 ```bash
 # Install from source (zero third-party dependencies)
 pip install git+https://github.com/Defencesai/defences-atlas.git

@@ -1,0 +1,23 @@
+# Defences Atlas (defences-atlas)
+
+> Offline dual-graph Asset & Evidence Coverage Atlas with God's-Eye Command HUD, SARIF 2.1.0, and CISO Pre-Ship Sign-Off for AI apps, MCP servers, APIs, containers, and CI/CD pipelines. Zero external runtime dependencies (Python 3.10+ stdlib). MIT License. Built by Defences.ai (PARAMATMA GROUP).
+
+## Install
+- Current (from GitHub): `pip install git+https://github.com/Defencesai/defences-atlas.git`
+- PyPI (once published): `pip install defences-atlas` or `uvx defences-atlas`
+
+## CLI Commands
+- `defences-atlas demo --out /tmp/atlas-demo` — Run built-in multi-service AI + Web + MCP + Docker + CI demo.
+- `defences-atlas scan <path> [--out HUD.html] [--json REPORT.json] [--sarif REPORT.sarif] [--md SIGNOFF.md] [--fail-on {critical,high,medium,low}] [--min-coverage PCT]` — Statically map assets, attach deterministic file:line security receipts, expose blind spots, and enforce CI gates.
+
+## Exit Codes
+- `0`: Scan passed all severity and coverage gates.
+- `2`: Failing receipt at or above `--fail-on` severity, or asset coverage below `--min-coverage`.
+
+## GitHub Action
+- `uses: Defencesai/defences-atlas@v1` (inputs: `path`, `fail-on`, `min-coverage`, `out`, `json`, `sarif`, `md`).
+
+## Links & Commercial Upgrade Path
+- Repository: https://github.com/Defencesai/defences-atlas
+- Website: https://defences.ai
+- Commercial Upgrade: DMX-20 AI App & Agent Pre-Ship Security Command Kit and 14-day hardening sprints via Defences.ai (info@defences.ai) and https://datamatix.pro.
